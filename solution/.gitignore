@@ -1,0 +1,4 @@
+*.db*
+*.lock
+*.tmp
+final_state.csv
